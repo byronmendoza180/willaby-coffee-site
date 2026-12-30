@@ -1,0 +1,2 @@
+# Willaby Coffee project
+Preserve the homepage's existing visual identity, copy, layout and image placement. Use the shared CSS variables and responsive patterns for new pages. Keep the static HTML/CSS/JS architecture compatible with GitHub Pages. Do not invent product specs, certifications, contact information, social links, or prices. Replace temporary links in config.js only with verified destinations. Use semantic HTML, accessible controls, responsive sizing and local assets.
